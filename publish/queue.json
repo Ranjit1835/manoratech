@@ -1,5 +1,31 @@
-{"items": [
-  {"id": "api-test-1", "file": "videos/api-test.mp4", "privacy": "private",
+{
+ "items": [
+  {
+   "id": "api-test-1",
+   "file": "videos/api-test.mp4",
+   "privacy": "private",
    "title": "API test (private) - safe to delete",
-   "description": "Private test upload from the ManoraTech publisher.", "tags": ["test"]}
-]}
+   "description": "Private test upload from the ManoraTech publisher.",
+   "tags": [
+    "test"
+   ]
+  },
+  {
+   "id": "ocean-depth",
+   "file": "videos/ocean-depth.mp4",
+   "title": "How Deep Is the Ocean, Really? (Depth Comparison)",
+   "description": "From the surface to the Challenger Deep: the deepest scuba dive (332 m), total darkness at 1,000 m, sperm whales hunting giant squid, the Titanic at 3,800 m, and the deepest point in the ocean at about 10,935 m. Drop Mount Everest in, and its peak would still be about 2 km under water.\n\nWhich depth surprised you most?\n\n---\nManora's Tech: 3D animations that show the world and universe to scale. Subscribe for more.\n#ocean #deepsea #shorts",
+   "tags": [
+    "ocean",
+    "deep sea",
+    "challenger deep",
+    "mariana trench",
+    "titanic",
+    "size comparison",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2026-12-13T20:30:00+05:30"
+  }
+ ]
+}
