@@ -1,1 +1,5 @@
-{"items": []}
+{"items": [
+  {"id": "api-test-1", "file": "videos/api-test.mp4", "privacy": "private",
+   "title": "API test (private) - safe to delete",
+   "description": "Private test upload from the ManoraTech publisher.", "tags": ["test"]}
+]}

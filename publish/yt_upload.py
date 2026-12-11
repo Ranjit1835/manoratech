@@ -32,7 +32,9 @@ def upload(item, token):
     when = dt.datetime.fromisoformat(item["publish_at"]) if item.get("publish_at") else None
     future = when is not None and when > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=15)
     status = {"selfDeclaredMadeForKids": False}
-    if future:
+    if item.get("privacy") == "private":
+        status["privacyStatus"] = "private"
+    elif future:
         status.update(privacyStatus="private", publishAt=when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     else:
         status["privacyStatus"] = "public"
