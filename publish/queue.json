@@ -109,6 +109,55 @@
     "shorts"
    ],
    "publish_at": "2026-12-18T20:30:00+05:30"
+  },
+  {
+   "id": "earth-water",
+   "file": "videos/earth-water.mp4",
+   "title": "If Earth Were a Basketball, How Much Water Is There?",
+   "description": "Shrink Earth to a basketball and all of its water fits in a ping pong ball (Woods Hole Oceanographic Institution). At that scale the ocean is thinner than a sheet of paper (~0.07 mm), the deepest trench is a 0.2 mm scratch, Everest is 0.17 mm, and all the fresh water we can drink is smaller than a popcorn kernel.\n\nDid you expect that?\n\n---\nManora's Tech: 3D animations that show the world and universe to scale. Subscribe for more.\n#earth #ocean #shorts",
+   "tags": [
+    "earth",
+    "water",
+    "ocean",
+    "scale",
+    "basketball earth",
+    "fresh water",
+    "science",
+    "shorts"
+   ],
+   "publish_at": "2026-12-19T20:30:00+05:30"
+  },
+  {
+   "id": "milkyway-usa",
+   "file": "videos/milkyway-usa.mp4",
+   "title": "If the Milky Way Were the Size of the USA, Where Are We?",
+   "description": "Shrink the Milky Way (~100,000 light years) to the width of the United States (~4,500 km). We're about 1,100 km from the centre, our whole solar system out to Neptune is about 2 cm across, the nearest star is ~190 m away (about two football fields), and the galaxy holds hundreds of billions of stars.\n\nWhere would you put us?\n\n---\nManora's Tech: 3D animations that show the world and universe to scale. Subscribe for more.\n#space #milkyway #shorts",
+   "tags": [
+    "milky way",
+    "galaxy",
+    "scale",
+    "solar system",
+    "nearest star",
+    "space",
+    "shorts"
+   ],
+   "publish_at": "2026-12-20T20:30:00+05:30"
+  },
+  {
+   "id": "jupiter-dive",
+   "file": "videos/jupiter-dive.mp4",
+   "title": "What If You Jumped Into Jupiter?",
+   "description": "Jupiter has no solid surface. You'd fall through hydrogen storms and clouds of ammonia and water; NASA's Galileo probe went silent about 150 km down in 1995. Deeper, the gas gets as dense as your body and you'd float above an ocean of liquid metallic hydrogen. Near the core it's around 20,000°C.\n\nWould you jump?\n\n---\nManora's Tech: 3D animations that show the world and universe to scale. Subscribe for more.\n#jupiter #space #shorts",
+   "tags": [
+    "jupiter",
+    "gas giant",
+    "galileo probe",
+    "metallic hydrogen",
+    "space",
+    "what if",
+    "shorts"
+   ],
+   "publish_at": "2026-12-21T20:30:00+05:30"
   }
  ]
 }
