@@ -239,6 +239,74 @@
     "shorts"
    ],
    "publish_at": "2026-12-26T20:30:00+05:30"
+  },
+  {
+   "id": "build-elevator",
+   "file": "videos/build-elevator.mp4",
+   "title": "How to Build an Elevator That Won't Fall",
+   "description": "Snap every cable and an elevator still stops. Real elevators usually hang from four to eight steel cables, and each one is strong enough to hold the car. If they all failed, a spinning wheel called a governor would lock its own rope, and that rope would pull steel wedges against the guide rails until the car stops.\n\nWould you ride it?\n\n---\nManora's Tech: 3D animations that show how the world works. Subscribe for more.\n#engineering #elevator #shorts",
+   "tags": [
+    "elevator",
+    "how elevators work",
+    "elevator safety brake",
+    "governor",
+    "engineering",
+    "3d animation",
+    "how to build",
+    "shorts"
+   ],
+   "publish_at": "2026-12-23T20:30:00+05:30"
+  },
+  {
+   "id": "build-gas-pump",
+   "file": "videos/build-gas-pump.mp4",
+   "title": "How to Build a Gas Pump That Knows Your Tank Is Full",
+   "description": "A gas pump shuts off with no camera and no computer. Gas rushing through a narrow section pulls air in through a tiny hole near the tip of the nozzle. When gas covers that hole, suction builds, a rubber diaphragm lifts, and a latch lets the valve snap shut.\n\nDid you ever notice the little hole?\n\n---\nManora's Tech: 3D animations that show how the world works. Subscribe for more.\n#engineering #gaspump #shorts",
+   "tags": [
+    "gas pump",
+    "how gas pumps work",
+    "venturi effect",
+    "automatic shutoff",
+    "engineering",
+    "3d animation",
+    "how to build",
+    "shorts"
+   ],
+   "publish_at": "2026-12-24T20:30:00+05:30"
+  },
+  {
+   "id": "hand-pump",
+   "file": "videos/hand-pump.mp4",
+   "title": "You Can't Suck Water Up From 100 Feet. So How Does This Work?",
+   "description": "Suction can only lift water about 33 feet at sea level. A deep hand pump gets around that by putting the piston at the bottom of the well, below the water line, and pushing the water up with two one-way valves.\n\nHave you ever used one?\n\n---\nManora's Tech: 3D animations that show how the world works. Subscribe for more.\n#engineering #water #shorts",
+   "tags": [
+    "hand pump",
+    "well pump",
+    "how it works",
+    "piston",
+    "water well",
+    "engineering",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2026-12-25T20:30:00+05:30"
+  },
+  {
+   "id": "build-toilet",
+   "file": "videos/build-toilet.mp4",
+   "title": "How to Build a Toilet That Flushes Without Electricity",
+   "description": "A toilet has no motor. Over a gallon of water drops from the tank, fills the bent pipe behind the bowl, and turns it into a siphon that drags everything down. The gurgle at the end is air breaking the siphon, and the water left in the bend keeps sewer gas out of your bathroom.\n\nDid you know why it gurgles?\n\n---\nManora's Tech: 3D animations that show how the world works. Subscribe for more.\n#engineering #plumbing #shorts",
+   "tags": [
+    "toilet",
+    "how toilets work",
+    "siphon",
+    "plumbing",
+    "engineering",
+    "3d animation",
+    "how to build",
+    "shorts"
+   ],
+   "publish_at": "2026-12-26T20:30:00+05:30"
   }
  ]
 }
