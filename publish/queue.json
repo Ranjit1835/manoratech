@@ -325,6 +325,91 @@
     "shorts"
    ],
    "publish_at": "2026-12-27T20:30:00+05:30"
+  },
+  {
+   "id": "seat-belt",
+   "file": "videos/seat-belt.mp4",
+   "title": "Pull It Slowly, It Slides. Yank It, It Locks. Why?",
+   "description": "A small weight spins with the spool. Pull hard and it swings out and catches a tooth. Hit the brakes and a pendulum pushes a hook into the wheel. Two locks, zero batteries.\n\nSimplified model. Some seat belts only lock when the car itself moves suddenly, so a yank test may not lock yours.\n\nDoes yours lock when you yank it?\n\n#howitworks #engineering #shorts",
+   "tags": [
+    "how it works",
+    "3d animation",
+    "engineering",
+    "shorts",
+    "seat belt",
+    "how seat belts work",
+    "car safety",
+    "car"
+   ],
+   "publish_at": "2026-12-28T20:30:00+05:30"
+  },
+  {
+   "id": "smoke-detector",
+   "file": "videos/smoke-detector.mp4",
+   "title": "There May Be Something Radioactive on Your Ceiling",
+   "description": "Ionization smoke detectors use a tiny amount of americium-241 to charge the air inside. Smoke breaks that small current, and the alarm goes off. The EPA says they pose no radiation health risk when properly handled. Never open or tamper with one.\n\nDid you know this was up there?\n\n#howitworks #engineering #shorts",
+   "tags": [
+    "how it works",
+    "3d animation",
+    "engineering",
+    "shorts",
+    "smoke detector",
+    "americium",
+    "how smoke detectors work",
+    "home safety"
+   ],
+   "publish_at": "2026-12-29T20:30:00+05:30"
+  },
+  {
+   "id": "microwave-door",
+   "file": "videos/microwave-door.mp4",
+   "title": "You Can See In. Why Can't Microwaves Get Out?",
+   "description": "The door has a metal mesh full of tiny holes. Light waves are small enough to slip through, but a microwave is almost 5 inches long, so it bounces back and heats your food.\n\nWaves are not drawn to scale.\n\nWhat's the last thing you microwaved?\n\n#howitworks #engineering #shorts",
+   "tags": [
+    "how it works",
+    "3d animation",
+    "engineering",
+    "shorts",
+    "microwave",
+    "how microwaves work",
+    "faraday cage",
+    "physics"
+   ],
+   "publish_at": "2026-12-30T20:30:00+05:30"
+  },
+  {
+   "id": "airplane-window",
+   "file": "videos/airplane-window.mp4",
+   "title": "There's a Hole in Your Airplane Window. On Purpose.",
+   "description": "It's called a bleed hole. It lets cabin air past the middle layer, so the strong outer layer takes the load and the middle one stays as a backup. It also helps keep your view clear of fog.\n\nWindow seat or aisle?\n\n#howitworks #engineering #shorts",
+   "tags": [
+    "how it works",
+    "3d animation",
+    "engineering",
+    "shorts",
+    "airplane window",
+    "bleed hole",
+    "airplane",
+    "aviation"
+   ],
+   "publish_at": "2026-12-31T20:30:00+05:30"
+  },
+  {
+   "id": "differential",
+   "file": "videos/differential.mp4",
+   "title": "Your Wheels Can't Spin at the Same Speed in a Turn",
+   "description": "In a right-angle turn, the outside wheel rolls almost 8 feet farther than the inside one (for wheels about 5 feet apart). The differential lets one engine drive both at different speeds. Simplified model.\n\nDid you know your car had this?\n\n#howitworks #engineering #shorts",
+   "tags": [
+    "how it works",
+    "3d animation",
+    "engineering",
+    "shorts",
+    "differential",
+    "how a differential works",
+    "car",
+    "gears"
+   ],
+   "publish_at": "2027-01-01T20:30:00+05:30"
   }
  ]
 }
