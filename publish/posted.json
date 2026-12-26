@@ -138,5 +138,40 @@
   "privacy": "private",
   "publish_at": "2026-12-27T15:00:00Z",
   "uploaded_at": "2026-12-26T10:49:18+00:00"
+ },
+ "seat-belt": {
+  "video_id": "5PEPzmudjBU",
+  "url": "https://youtube.com/shorts/5PEPzmudjBU",
+  "privacy": "private",
+  "publish_at": "2026-12-28T15:00:00Z",
+  "uploaded_at": "2026-12-26T12:11:39+00:00"
+ },
+ "smoke-detector": {
+  "video_id": "3YHRdakH-qw",
+  "url": "https://youtube.com/shorts/3YHRdakH-qw",
+  "privacy": "private",
+  "publish_at": "2026-12-29T15:00:00Z",
+  "uploaded_at": "2026-12-26T12:11:41+00:00"
+ },
+ "microwave-door": {
+  "video_id": "l4rtRk1rVxQ",
+  "url": "https://youtube.com/shorts/l4rtRk1rVxQ",
+  "privacy": "private",
+  "publish_at": "2026-12-30T15:00:00Z",
+  "uploaded_at": "2026-12-26T12:11:43+00:00"
+ },
+ "airplane-window": {
+  "video_id": "KuC0rV7dnYM",
+  "url": "https://youtube.com/shorts/KuC0rV7dnYM",
+  "privacy": "private",
+  "publish_at": "2026-12-31T15:00:00Z",
+  "uploaded_at": "2026-12-26T12:11:44+00:00"
+ },
+ "differential": {
+  "video_id": "vM3Pq5_S0Qg",
+  "url": "https://youtube.com/shorts/vM3Pq5_S0Qg",
+  "privacy": "private",
+  "publish_at": "2027-01-01T15:00:00Z",
+  "uploaded_at": "2026-12-26T12:11:46+00:00"
  }
 }
