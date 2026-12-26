@@ -307,6 +307,24 @@
     "shorts"
    ],
    "publish_at": "2026-12-26T20:30:00+05:30"
+  },
+  {
+   "id": "wrong-key",
+   "file": "videos/wrong-key.mp4",
+   "title": "The Wrong Key Fits. So Why Won't It Turn?",
+   "description": "Five spring-loaded pins, each cut in two. Only the right key lifts every cut to the same line. On some locks, one step on the key is just 0.015 inch.\n\nHow many keys do you carry?\n\n#howitworks #lock #shorts",
+   "tags": [
+    "how it works",
+    "lock",
+    "key",
+    "pin tumbler lock",
+    "how locks work",
+    "3d animation",
+    "engineering",
+    "mechanism",
+    "shorts"
+   ],
+   "publish_at": "2026-12-27T20:30:00+05:30"
   }
  ]
 }
