@@ -499,6 +499,101 @@
     "3d animation"
    ],
    "publish_at": "2027-01-01T20:30:00+05:30"
+  },
+  {
+   "id": "coin-puzzle",
+   "file": "videos/coin-puzzle.mp4",
+   "title": "How Many Times Does This Coin Spin? 🪙",
+   "description": "Roll a coin around another coin of the same size. Most people say it spins once. It spins twice.\n\nRolling along the edge gives one turn. Going around a circle turns the coin once more. This is called the coin rotation paradox.\n\nOn May 1, 1982, a version of this puzzle appeared on the SAT. The expected answer was 3. The real answer was 4, and it was not one of the choices. Three students reported it, and about 300,000 tests were rescored.\n\nSources: Education Week (June 2, 1982), Scientific American, Wolfram MathWorld. The test page in the video is a recreation.\n\n#math #puzzle #paradox #shorts",
+   "tags": [
+    "coin rotation paradox",
+    "coin puzzle",
+    "math puzzle",
+    "SAT question",
+    "paradox",
+    "brain teaser",
+    "math",
+    "geometry",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2027-01-03T06:30:00+05:30"
+  },
+  {
+   "id": "knuckle-crack",
+   "file": "videos/knuckle-crack.mp4",
+   "title": "What Actually Cracks In Your Knuckles? 😮",
+   "description": "That crack is not your bones. When you pull a finger, pressure in the joint fluid drops and a gas cavity forms. In 2015, researchers watched it happen in real time with MRI.\n\nAfter a crack, the joint needs about 20 minutes before it can crack again. So far, studies have not found a link between knuckle cracking and arthritis. If a joint hurts or swells, see a doctor.\n\nScientists still debate some details of the sound.\n\nSources: Kawchuk et al., PLOS ONE (2015), University of Alberta. The joint and the MRI view are 3D recreations.\n\n#body #science #anatomy #shorts",
+   "tags": [
+    "knuckle cracking",
+    "why do knuckles crack",
+    "joints",
+    "human body",
+    "anatomy",
+    "mri",
+    "science",
+    "how it works",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2027-01-04T06:30:00+05:30"
+  },
+  {
+   "id": "wrinkled-fingers",
+   "file": "videos/wrinkled-fingers.mp4",
+   "title": "Why Do Your Fingers Wrinkle In Water? 🤔",
+   "description": "It is not just water soaking in. Your nerves make the blood vessels under the skin shrink, the inside pulls in, and the skin folds.\n\nDoctors noticed in the 1930s that fingers with nerve damage did not wrinkle. In a 2013 study, people with wrinkled fingers moved wet objects about 12 percent faster. Why the wrinkles are not permanent, and whether they evolved for grip, is still being studied.\n\nSources: Nature News (2013), Popular Science, The Scientist. The hands and the skin are 3D illustrations.\n\n#body #science #anatomy #shorts",
+   "tags": [
+    "why fingers wrinkle in water",
+    "pruney fingers",
+    "human body",
+    "skin",
+    "nerves",
+    "anatomy",
+    "science",
+    "how it works",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2027-01-05T06:30:00+05:30"
+  },
+  {
+   "id": "zipper-secret",
+   "file": "videos/zipper-secret.mp4",
+   "title": "Why Can't You Pull A Zipper Apart? 🤐",
+   "description": "Pull a zipper sideways and it holds. Move the slider and it opens with one finger.\n\nEvery tooth has a bump on top and a hollow underneath, and each bump sits in the next hollow. The slider has a Y-shaped channel. Going up, it tilts the teeth and presses them together. Going down, a wedge splits them apart, one tooth at a time.\n\nSources: HowStuffWorks, CBC, Wikipedia. The parts are enlarged and simplified in 3D.\n\n#howitworks #engineering #zipper #shorts",
+   "tags": [
+    "how a zipper works",
+    "zipper",
+    "engineering",
+    "how it works",
+    "everyday objects",
+    "mechanism",
+    "invention",
+    "science",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2027-01-06T06:30:00+05:30"
+  },
+  {
+   "id": "yawn-challenge",
+   "file": "videos/yawn-challenge.mp4",
+   "title": "Try Not To Yawn 🥱",
+   "description": "In controlled studies, roughly 40 to 60 percent of people yawned after watching a video of someone else yawning. Hearing a yawn, or reading about one, can set it off too. Dogs can catch yawns from people.\n\nMost children do not catch yawns until they are about four. Scientists still are not sure why yawns spread. One idea is that a yawn makes the brain more alert, so a spreading yawn makes the group more alert.\n\nDid you yawn? Tell me in the comments.\n\nSources: Live Science, NPR, Psychology Today, Scientific American.\n\n#yawn #challenge #science #shorts",
+   "tags": [
+    "try not to yawn",
+    "yawn challenge",
+    "why is yawning contagious",
+    "yawning",
+    "brain",
+    "human body",
+    "science",
+    "psychology",
+    "3d animation",
+    "shorts"
+   ],
+   "publish_at": "2027-01-07T06:30:00+05:30"
   }
  ]
 }
